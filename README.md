@@ -17,6 +17,7 @@ leetcode-solutions/
 - **Language:** Java 24
 - **Build Tool:** Maven
 - **Testing Framework:** JUnit 5 (Jupiter)
+- **Code Formatter:** Spotless with Google Java Format
 - **IDE:** IntelliJ IDEA compatible
 
 ## Prerequisites
@@ -46,6 +47,20 @@ mvn test
 ```bash
 cd easy/remove-element
 mvn test
+```
+
+### Code Formatting
+
+This project uses [Spotless](https://github.com/diffplug/spotless) with [Google Java Format](https://github.com/google/google-java-format) to maintain consistent code style.
+
+**Check code formatting:**
+```bash
+mvn spotless:check
+```
+
+**Apply formatting automatically:**
+```bash
+mvn spotless:apply
 ```
 
 ## Solutions
@@ -94,3 +109,5 @@ This project is licensed under the MIT License.
 - [LeetCode](https://leetcode.com/) - Algorithm problems
 - [Maven](https://maven.apache.org/) - Build automation
 - [JUnit 5](https://junit.org/junit5/) - Testing framework
+- [Spotless](https://github.com/diffplug/spotless) - Code formatter
+- [Google Java Format](https://github.com/google/google-java-format) - Java style guide
